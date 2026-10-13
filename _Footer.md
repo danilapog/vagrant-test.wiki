@@ -1,1 +1,2 @@
 Just footer
+Home page
